@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fuse Flow — Design limpo + performance + resultado</title>
+<meta name="description" content="Fuse Flow: sites sob medida do briefing à entrega, conduzidos por Samuel de Siqueira Silva.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- Fuse wire spine: the signature element. A wire runs the length of the page; -->
+<!-- a spark travels along it as the visitor scrolls, "flowing" from section to section. -->
+<div class="fuse-spine" aria-hidden="true">
+  <svg class="fuse-spine__wire" width="3" height="100%" preserveAspectRatio="none">
+    <line x1="1.5" y1="0" x2="1.5" y2="100%" />
+  </svg>
+  <div class="fuse-spine__spark"></div>
+</div>
+
+<header class="nav">
+  <a href="#top" class="nav__mark">fuse<span class="nav__mark-dot">·</span>flow</a>
+  <nav class="nav__links">
+    <a href="#sobre">Sobre</a>
+    <a href="#servicos">Serviços</a>
+    <a href="#processo">Processo</a>
+    <a href="#projetos">Projetos</a>
+    <a href="#contato" class="nav__cta">Contato</a>
+  </nav>
+  <button class="nav__burger" id="navBurger" aria-label="Abrir menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <p class="eyebrow">Fuse Flow — estúdio de sites, uma pessoa só</p>
+    <h1 class="hero__title">
+      <span class="hero__title-line" data-ignite>Uma faísca de ideia.</span>
+      <span class="hero__title-line hero__title-line--accent" data-ignite>Um site no ar.</span>
+    </h1>
+    <p class="hero__lede">Design limpo + performance + resultado. É isso que a gente faz — e por "a gente" quero dizer eu, do briefing à entrega.</p>
+    <div class="hero__actions">
+      <a class="btn btn--primary" href="mailto:fuseflowco@gmail.com">Enviar um e-mail</a>
+      <a class="btn btn--ghost" href="https://www.instagram.com/flowfuse.co/" target="_blank" rel="noopener">Ver no Instagram</a>
+    </div>
+    <div class="hero__meta">
+      <div class="hero__meta-item">
+        <span class="hero__meta-num">01</span>
+        <span class="hero__meta-label">dono &amp; operação</span>
+      </div>
+      <div class="hero__meta-item">
+        <span class="hero__meta-num">HTML/CSS/JS</span>
+        <span class="hero__meta-label">stack sob medida</span>
+      </div>
+      <div class="hero__meta-item">
+        <span class="hero__meta-num">100%</span>
+        <span class="hero__meta-label">foco no cliente</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOBRE -->
+  <section class="sobre" id="sobre">
+    <div class="section-head">
+      <p class="eyebrow">Sobre</p>
+      <h2>Uma pessoa, todo o processo.</h2>
+    </div>
+    <div class="sobre__grid">
+      <div class="sobre__portrait">
+        <img src="assets/samuel.jpeg" alt="Samuel de Siqueira Silva, fundador da Fuse Flow">
+      </div>
+      <div class="sobre__text">
+        <p>Meu nome é <strong>Samuel de Siqueira Silva</strong> e a Fuse Flow é o meu estúdio de sites. Não é uma equipe grande, é uma escolha: manter o processo inteiro — conversa, design, código e entrega — nas mãos de uma única pessoa, para que nada se perca no meio do caminho.</p>
+        <p>A ideia por trás do nome é simples. Um <em>fuse</em> é o ponto onde uma faísca vira ação; <em>flow</em> é o fluxo que leva essa faísca até o resultado. É esse o meu trabalho: pegar a ideia do cliente e conduzi-la, sem atrito, até um site limpo, rápido e que funciona de verdade.</p>
+        <p class="sobre__signature">Fuse Flow — design limpo + performance + resultado.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVIÇOS -->
+  <section class="servicos" id="servicos">
+    <div class="section-head">
+      <p class="eyebrow">Serviços</p>
+      <h2>Onde a faísca pega.</h2>
+    </div>
+    <div class="servicos__grid">
+      <article class="card">
+        <h3>Sites institucionais</h3>
+        <p>Presença profissional para negócios e marcas que precisam de um endereço próprio na internet — claro, rápido e fácil de navegar.</p>
+      </article>
+      <article class="card">
+        <h3>Landing pages</h3>
+        <p>Páginas enxutas e focadas em conversão para campanhas, lançamentos e ofertas específicas.</p>
+      </article>
+      <article class="card">
+        <h3>Performance &amp; SEO</h3>
+        <p>Sites leves, rápidos de carregar e organizados para aparecer melhor nas buscas — performance não é detalhe, é parte do design.</p>
+      </article>
+      <article class="card">
+        <h3>Manutenção &amp; suporte</h3>
+        <p>Ajustes, atualizações de conteúdo e acompanhamento depois que o site já está no ar.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- PROCESSO -->
+  <section class="processo" id="processo">
+    <div class="section-head">
+      <p class="eyebrow">Processo</p>
+      <h2>Do briefing ao ar, em quatro passos.</h2>
+    </div>
+    <ol class="processo__list">
+      <li class="processo__item">
+        <span class="processo__num">01</span>
+        <div>
+          <h3>Briefing</h3>
+          <p>Conversamos sobre o objetivo, o público e as referências visuais do projeto.</p>
+        </div>
+      </li>
+      <li class="processo__item">
+        <span class="processo__num">02</span>
+        <div>
+          <h3>Design</h3>
+          <p>Construo um protótipo visual alinhado à identidade e ao objetivo do cliente.</p>
+        </div>
+      </li>
+      <li class="processo__item">
+        <span class="processo__num">03</span>
+        <div>
+          <h3>Desenvolvimento</h3>
+          <p>O site é codificado com atenção a performance, responsividade e detalhes de interação.</p>
+        </div>
+      </li>
+      <li class="processo__item">
+        <span class="processo__num">04</span>
+        <div>
+          <h3>Entrega &amp; suporte</h3>
+          <p>Site no ar, com acompanhamento próximo depois do lançamento.</p>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <!-- PROJETOS -->
+  <section class="projetos" id="projetos">
+    <div class="section-head">
+      <p class="eyebrow">Projetos</p>
+      <h2>Os primeiros estão a caminho.</h2>
+    </div>
+    <div class="projetos__empty">
+      <p>A Fuse Flow está com a agenda aberta para os primeiros clientes. Cada projeto entregue aparece aqui — o seu pode ser o próximo.</p>
+      <a class="btn btn--ghost" href="mailto:fuseflowco@gmail.com">Quero ser o primeiro projeto</a>
+    </div>
+  </section>
+
+  <!-- CONTATO -->
+  <section class="contato" id="contato">
+    <div class="section-head">
+      <p class="eyebrow">Contato</p>
+      <h2>Vamos colocar sua ideia no ar?</h2>
+    </div>
+    <div class="contato__grid">
+      <a class="contato__card" href="mailto:fuseflowco@gmail.com">
+        <span class="contato__label">E-mail da Fuse Flow</span>
+        <span class="contato__value">fuseflowco@gmail.com</span>
+      </a>
+      <a class="contato__card" href="https://www.instagram.com/flowfuse.co/" target="_blank" rel="noopener">
+        <span class="contato__label">Instagram</span>
+        <span class="contato__value">@flowfuse.co</span>
+      </a>
+      <a class="contato__card" href="mailto:samuelsiqueiraforcajovem1@gmail.com">
+        <span class="contato__label">Falar direto com o Samuel</span>
+        <span class="contato__value">samuelsiqueiraforcajovem1@gmail.com</span>
+      </a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <span>fuse·flow</span>
+  <span>Design limpo + performance + resultado.</span>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
